@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #121214;
+  --panel: #1a1a1d;
+  --muted: #2c2c30;
+  --text: #f7f7f8;
+  --accent: #9aa0a6;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.btn {
+  @apply px-4 py-2 rounded-2xl shadow transition border border-graphite-700 bg-graphite-800 hover:bg-graphite-700;
+}
+
+.input {
+  @apply bg-graphite-900 border border-graphite-700 rounded-xl px-3 py-2 outline-none focus:border-graphite-400;
+}
+
+.card {
+  @apply bg-graphite-900/70 backdrop-blur border border-graphite-800 rounded-2xl p-4 shadow;
+}
